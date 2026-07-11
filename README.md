@@ -116,15 +116,15 @@
 <table>
   <tr>
     <td>
-      <h4><a href="https://github.com/TriThongVoSi/SE122-Code-MicroserviceReady-Test">Smart Agriculture Microservices</a></h4>
+      <h4><a href="https://github.com/elnino282/VietFuture2026">Smart Agriculture Microservices</a></h4>
       <p>API Gateway, separated services, RabbitMQ event flow, service communication and notification pipeline</p>
       <p>
-        <img src="https://img.shields.io/badge/Java_21-21262d?style=flat&logo=openjdk&logoColor=8b949e" alt="Java 21" />
+        <img src="https://img.shields.io/badge/Java_21-21262d?style=flat&logo=openjdk&logoColor=8b949e" alt="Java 23" />
         <img src="https://img.shields.io/badge/Spring_Cloud-21262d?style=flat&logo=spring&logoColor=8b949e" alt="Spring Cloud" />
         <img src="https://img.shields.io/badge/API_Gateway-21262d?style=flat" alt="API Gateway" />
         <img src="https://img.shields.io/badge/RabbitMQ-21262d?style=flat&logo=rabbitmq&logoColor=8b949e" alt="RabbitMQ" />
         <img src="https://img.shields.io/badge/Docker_Compose-21262d?style=flat&logo=docker&logoColor=8b949e" alt="Docker Compose" />
-        <img src="https://img.shields.io/badge/PostgreSQL-21262d?style=flat&logo=postgresql&logoColor=8b949e" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/PostgreSQL-21262d?style=flat&logo=postgresql&logoColor=8b949e" alt="MySQL" />
       </p>
     </td>
   </tr>
