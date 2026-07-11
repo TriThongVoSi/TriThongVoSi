@@ -83,7 +83,7 @@
       <h4><a href="https://github.com/TriThongVoSi/SE330-ElectronicMedicalRecord">EMR Backend System</a></h4>
       <p>Java backend foundation with OOP domain design, Spring Security, JWT auth and PostgreSQL schema design</p>
       <p>
-        <img src="https://img.shields.io/badge/Java_21-21262d?style=flat&logo=openjdk&logoColor=8b949e" alt="Java 21" />
+        <img src="https://img.shields.io/badge/Java_23-21262d?style=flat&logo=openjdk&logoColor=8b949e" alt="Java 23" />
         <img src="https://img.shields.io/badge/Spring_Boot_3-21262d?style=flat&logo=springboot&logoColor=8b949e" alt="Spring Boot 3" />
         <img src="https://img.shields.io/badge/PostgreSQL-21262d?style=flat&logo=postgresql&logoColor=8b949e" alt="PostgreSQL" />
         <img src="https://img.shields.io/badge/Spring_Security-21262d?style=flat&logo=springsecurity&logoColor=8b949e" alt="Spring Security" />
@@ -100,7 +100,7 @@
       <h4><a href="https://github.com/TriThongVoSi/SE122-Code-MicroserviceReady-Test">Smart Agriculture Platform - Marketplace + AI Assistant</a></h4>
       <p>Product-focused monolith with crop and season tracking, marketplace inventory, buyer orders, mock payment and AI assistant for farm advisory</p>
       <p>
-        <img src="https://img.shields.io/badge/Java_21-21262d?style=flat&logo=openjdk&logoColor=8b949e" alt="Java 21" />
+        <img src="https://img.shields.io/badge/Java_23-21262d?style=flat&logo=openjdk&logoColor=8b949e" alt="Java 23" />
         <img src="https://img.shields.io/badge/Spring_Boot_3-21262d?style=flat&logo=springboot&logoColor=8b949e" alt="Spring Boot 3" />
         <img src="https://img.shields.io/badge/PostgreSQL-21262d?style=flat&logo=postgresql&logoColor=8b949e" alt="PostgreSQL" />
         <img src="https://img.shields.io/badge/Crop_Management-21262d?style=flat" alt="Crop Management" />
@@ -119,7 +119,7 @@
       <h4><a href="https://github.com/elnino282/VietFuture2026">Smart Agriculture Microservices</a></h4>
       <p>API Gateway, separated services, RabbitMQ event flow, service communication and notification pipeline</p>
       <p>
-        <img src="https://img.shields.io/badge/Java_21-21262d?style=flat&logo=openjdk&logoColor=8b949e" alt="Java 23" />
+        <img src="https://img.shields.io/badge/Java_23-21262d?style=flat&logo=openjdk&logoColor=8b949e" alt="Java 23" />
         <img src="https://img.shields.io/badge/Spring_Cloud-21262d?style=flat&logo=spring&logoColor=8b949e" alt="Spring Cloud" />
         <img src="https://img.shields.io/badge/API_Gateway-21262d?style=flat" alt="API Gateway" />
         <img src="https://img.shields.io/badge/RabbitMQ-21262d?style=flat&logo=rabbitmq&logoColor=8b949e" alt="RabbitMQ" />
